@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Z-Shield | IBM Z Real-Time Fraud Detection</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>⚡ Z-Shield Enterprise Dashboard</h1>
+        <p>Simulating IBM Z Telum AI Accelerator for Sub-Millisecond Fraud Prevention</p>
+    </header>
+
+    <main>
+        <section class="metrics-grid">
+            <div class="card">
+                <h3>Total Transactions</h3>
+                <p id="total-count">0</p>
+            </div>
+            <div class="card alert">
+                <h3>Fraud Blocked</h3>
+                <p id="fraud-count">0</p>
+            </div>
+            <div class="card">
+                <h3>Avg. Latency</h3>
+                <p>0.42 ms</p>
+            </div>
+        </section>
+
+        <section class="control-panel">
+            <button id="start-btn" class="primary-btn">Start Transaction Stream</button>
+            <button id="stop-btn" class="secondary-btn">Pause</button>
+        </section>
+
+        <section class="table-container">
+            <h2>Live Transaction Stream</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Tx ID</th>
+                        <th>Amount</th>
+                        <th>Location</th>
+                        <th>Risk Score</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody id="transaction-log">
+                    <!-- Dynamic rows injected via JS -->
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
